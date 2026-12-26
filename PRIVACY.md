@@ -2,26 +2,24 @@
 
 ## Purpose
 
-This repository is a personal portfolio case study about completed work. It is not the Fixstant production application and is not an official company publication.
+This is Justice Momoh's personal portfolio case study of work as Founder, Operations Lead and Project Manager at Fixstant from September 2024 to February 2026. It is not the company production application or an official company publication.
 
 ## Information used
 
-The case study uses information visible on public Fixstant web pages, screenshots captured from those public pages, and workflow documents supplied for the portfolio project.
+Public product pages and screenshots, supplied workflow documents, and the founder's professional account of the work. Public screenshots captured on 7 August 2026 postdate the leadership period and illustrate product surfaces only.
 
 ## Information excluded
 
-The repository does not include private source code, passwords, access tokens, customer records, private dashboards, internal percentages, confidential settlement rules, or unpublished commercial logic.
+Private production code, credentials, customer records, identity documents, private dashboards, internal model instructions, performance figures, confidential settlement rules, unpublished commercial logic and investor identity are not included.
 
 ## Evidence labels
 
-Publicly visible means the information was observable on a public Fixstant page.
+- **Visible publicly:** observable on a public Fixstant page; not proof of actual transaction volumes or internal implementation.
+- **Documented flow:** described in supplied workflow materials.
+- **Founder-reported internal work:** two Gemini API workflows for provider matching and advisory suspicious-account screening, developed and internally tested during the leadership period, according to the founder's account. Human staff made final verification decisions. Not independently confirmed by the public repository.
+- **Proposed recommendation:** enquiry triage, job-brief completeness and dispute-summary assistance, not claimed as implemented.
+- **Pending evidence:** public verification of internal deployment, user adoption, measured outcomes and independent control effectiveness.
 
-Documented means the information was confirmed in a supplied workflow document.
+The reported 200+ figure combines application registrations and WhatsApp community memberships; it is not a deduplicated user count, revenue or completed bookings. The 13-person team comprised different working arrangements, not necessarily 13 salaried full-time employees.
 
-Proposed means the idea was developed during the period covered by the case study but is not presented as implemented.
-
-Pending verification means there is not enough public or supplied evidence to make the claim.
-
-## Role statement
-
-From September 2024 to February 2026, I worked in a Project Manager and Operations Lead capacity. The future AI integration shown in the case study was a proposal developed during that period and is presented as a future recommendation rather than an implemented feature.
+The editorial revision is dated 26 December 2026. Existing project dates and Git history are preserved.

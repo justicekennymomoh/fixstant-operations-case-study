@@ -2,7 +2,7 @@
 
 ## Context
 
-I worked with Fixstant as Project Manager and Operations Lead from September 2024 to February 2026. The product served several groups with different needs: clients looking for trusted help, artisans looking for clear work opportunities, marketers supporting growth, and operations teams responsible for quality and resolution.
+I founded Fixstant and served as Operations Lead and Project Manager from September 2024 to February 2026. I coordinated a 13-person startup team with paid, part-time, stipend-based and internship arrangements, and secured US$5,000 in external seed investment. Early engagement included more than 200 combined application registrations and WhatsApp community memberships (founder-reported, not deduplicated or evidence of bookings). The product served several groups with different needs: clients looking for trusted help, artisans looking for clear work opportunities, marketers supporting growth, and operations teams responsible for quality and resolution.
 
 The central challenge was not simply designing a booking page. It was creating a service journey that could remain understandable when price, availability, materials, timing, or trust changed.
 
@@ -48,19 +48,26 @@ The lesson was that clear ownership matters, but shared state matters just as mu
 
 ## Challenge 6: Presenting the work responsibly
 
-This portfolio project had to show strategic and operational depth without exposing private company information. I did not have access to the production source code, and source code was not required to explain the work.
+This portfolio project had to show strategic and operational depth without exposing private company information. Production source code and private operational records are not included in this public portfolio; they are not needed to explain the operating model.
 
 The public case study uses public pages, supplied workflow documents, and carefully stated professional context. It does not publish private dashboards, customer information, internal percentages, settlement rules, credentials, or confidential commercial logic.
 
 The lesson was that a credible portfolio does not need to reveal everything. It needs to show sound thinking, responsible boundaries, and evidence for every important claim.
 
-## Future AI integration recommendation
+## Internal AI workflows and governance
 
-During the period covered by this case study, I proposed a future AI integration that could help the team organise enquiries, identify missing details in job briefs, support matching, summarise operational cases, and route sensitive issues to people.
+During my leadership, I developed and governed two internal Google Gemini API workflows and evaluated their outputs in internal testing:
 
-The purpose was to reduce repetitive coordination and help teams respond consistently. Human ownership would remain essential for quotations, payment exceptions, disputes, and other decisions with meaningful consequences.
+- **Provider matching:** suggest candidate providers using the requested service, locality and availability to support operational coordination.
+- **Suspicious-account screening:** flag inconsistent registration or account patterns for human review. Screening was advisory and separate from the four-pillar identity verification process. Authorised staff retained verification decisions; the AI did not approve, reject or ban accounts.
 
-This was a recommendation rather than an implemented feature.
+I defined the desired behaviour, configured instructions, evaluated results and set boundaries for human review. The workflows addressed repetitive coordination and screening needs without delegating consequential decisions to the model. These are founder-reported internal implementation and testing claims, not independently verified production metrics.
+
+### Further concepts
+
+I also proposed enquiry triage, job-brief completeness checks and dispute-summary support. These remain recommendations rather than claimed implemented features. Human ownership remains essential for quotations, payment exceptions, disputes and other consequential decisions.
+
+**Editorial clarification (26 December 2026):** The earlier case study described a wider AI proposal without distinguishing it from the two internal workflows. This revision corrects the distinction while retaining the genuine project dates and separate proposed features. Public product screenshots taken on 7 August 2026 do not establish internal AI deployment or performance.
 
 ## What I would measure
 
