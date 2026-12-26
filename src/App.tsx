@@ -28,14 +28,15 @@ const edgeCases = [
   ["Incomplete brief", "Ask for missing media or context before an artisan commits to a quote."],
 ];
 
-function Evidence({ type }: { type: "live" | "documented" | "proposed" | "pending" }) {
+function Evidence({ type }: { type: "live" | "documented" | "proposed" | "pending" | "reported" }) {
   const labels = {
     live: "Visible live",
     documented: "Documented flow",
     proposed: "Proposed recommendation",
     pending: "Pending evidence",
+    reported: "Founder-reported internal testing",
   };
-  return <span className={`evidence evidence-${type}`}>{labels[type]}</span>;
+  return <span className={`evidence evidence-${type === "reported" ? "documented" : type}`}>{labels[type]}</span>;
 }
 
 export default function Home() {
@@ -59,10 +60,10 @@ export default function Home() {
           <p className="eyebrow"><span>Fixstant</span> / Product &amp; Marketplace Operations</p>
           <h1>Making a local services marketplace <em>operable.</em></h1>
           <p className="dek">
-            How I helped structure the operating system behind a marketplace serving several user groups, from a client&apos;s first request to quotation, agreement, service delivery and resolution.
+            How I founded and led Fixstant, structured its service workflows and developed internal Gemini-powered matching and screening with human review.
           </p>
           <div className="hero-meta">
-            <div><span>Role</span><strong>Project Manager &amp; Operations Lead</strong></div>
+            <div><span>Role</span><strong>Founder, Operations Lead &amp; Project Manager</strong></div>
             <div><span>Period</span><strong>September 2024 to February 2026</strong></div>
             <div><span>Market</span><strong>Lagos, Nigeria</strong></div>
           </div>
@@ -80,8 +81,8 @@ export default function Home() {
 
       <section className="summary-strip" aria-label="Case study summary">
         <p><span>Challenge</span>Turn informal service coordination into a trusted, trackable transaction.</p>
-        <p><span>Operating idea</span>Make every handoff, decision and exception an explicit state.</p>
-        <p><span>Evidence</span>Live public flows + supplied workflow documents, sanitised for public use.</p>
+        <p><span>Operating idea</span>13-person mixed startup team; US$5,000 external seed investment.</p>
+        <p><span>Evidence</span>Public product flows, documented workflows and founder-reported internal AI work.</p>
       </section>
 
       <section className="section intro" id="role">
@@ -90,7 +91,7 @@ export default function Home() {
           <h2>The screen was only one part of the product.</h2>
           <p className="lead">The harder problem was coordinating people who price, trust, schedule and complete work differently.</p>
           <p>
-            My remit sat between product delivery and marketplace operations: translate real world behaviour into clear workflows, align teams around shared service states, and make the difficult paths as deliberate as the normal path.
+            I founded Fixstant, coordinated a 13-person team across product, engineering, design, marketing and operations, and secured US$5,000 in external seed investment. The team included paid, part-time, stipend and internship roles. We covered more than 50 service categories and attracted more than 200 combined app registrations and WhatsApp community memberships, according to my account; these are not deduplicated users or bookings.
           </p>
         </div>
         <aside className="role-card">
@@ -101,7 +102,7 @@ export default function Home() {
             <li>Workflow rules &amp; operational handoffs</li>
             <li>Exception and escalation design</li>
             <li>Growth operations enablement</li>
-            <li>Future AI integration concept proposed during the case study period</li>
+            <li>Internal Gemini matching and advisory screening; configuration, testing and human oversight</li>
           </ul>
           <p className="confidentiality">Public version: commercial percentages, settlement rules and private controls are intentionally excluded.</p>
         </aside>
@@ -168,7 +169,7 @@ export default function Home() {
           <article className="muted-surface">
             <div className="surface-top"><span>04</span><Evidence type="pending" /></div>
             <h3>Admin &amp; Operations</h3>
-            <p>Verification, case oversight, complaints, disputes, payments and platform controls.</p>
+            <p>Staff-led provider verification, case oversight, complaints, disputes and advisory AI-assisted screening.</p>
           </article>
         </div>
         <div className="system-rails">
@@ -209,7 +210,7 @@ export default function Home() {
         <div className="section-label">05 / Product evidence</div>
         <div className="proof-heading">
           <h2>Public surfaces show the operating model taking shape.</h2>
-          <p>Captured from the live Fixstant site on 7 August 2026. No production code or private account access was used.</p>
+          <p>Captured from the public Fixstant site on 7 August 2026, after my leadership period. These images illustrate public product surfaces; they do not prove internal AI implementation or feature dates.</p>
         </div>
         <div className="proof-grid">
           <figure className="proof-wide">
@@ -278,36 +279,36 @@ export default function Home() {
       </section>
 
       <section className="section future-recommendation">
-        <div className="section-label">09 / Future AI integration recommendation</div>
+        <div className="section-label">09 / Applied AI and human oversight</div>
         <div className="recommendation-heading">
-          <div><h2>An improvement concept proposed during the period covered.</h2><p>During the period covered by this case study, I proposed a future AI assisted layer to make enquiries, job briefs and operational escalations easier to coordinate. It is presented as a future recommendation rather than an implemented feature.</p></div>
-          <Evidence type="proposed" />
+          <div><h2>Two internally tested Gemini workflows.</h2><p>I developed and governed internal Google Gemini API workflows for provider matching and suspicious-account screening during my leadership. I defined behaviour, configured instructions, evaluated outputs and kept consequential decisions with authorised staff. Internal testing is reported from my own work; public screenshots do not independently verify it. Enquiry triage, brief completeness and dispute summaries remain proposed extensions.</p></div>
+          <Evidence type="reported" />
         </div>
         <div className="recommendation-pipeline">
-          <article><span>Potential input</span><h3>Enquiry &amp; job brief</h3><p>Bring web, social and messaging requests into a consistent triage path.</p></article>
+          <article><span>Workflow 01</span><h3>Provider matching</h3><p>Suggest providers using service category, location and availability, to assist marketplace coordination.</p></article>
           <i aria-hidden="true">→</i>
-          <article><span>Suggested assistance</span><h3>Operational support</h3><p>Classify intent, flag missing details, suggest matches and summarise cases for the team.</p></article>
+          <article><span>Workflow 02</span><h3>Advisory account screening</h3><p>Flag potentially inconsistent registration or account patterns for human review, without deciding account status.</p></article>
           <i aria-hidden="true">→</i>
-          <article><span>Human ownership</span><h3>Team decision</h3><p>Keep quotes, payment exceptions, disputes and sensitive escalations with accountable people.</p></article>
+          <article><span>Human ownership</span><h3>Authorised staff review</h3><p>Staff review identity records separately and retain final verification decisions. AI does not approve, reject or ban accounts.</p></article>
         </div>
-        <div className="guardrail-row"><span>Guardrails I recommended</span><b>Minimum data access</b><b>Visible escalation</b><b>Decision records</b><b>Human override</b></div>
+        <div className="guardrail-row"><span>Governance boundaries</span><b>Advisory matching</b><b>Advisory screening</b><b>Separate identity checks</b><b>Human decisions</b></div>
       </section>
 
       <section className="section evidence-index">
         <div className="section-label">10 / Evidence boundary</div>
-        <div className="evidence-heading"><h2>What is verified, documented and still unknown.</h2><p>This case study distinguishes live evidence, documented workflow design and a future recommendation developed during the period covered.</p></div>
+        <div className="evidence-heading"><h2>What is verified, documented and still unknown.</h2><p>Updated 26 December 2026: this case study separates public evidence, documented workflows, founder-reported internal AI implementation and future recommendations. It corrects the earlier description of the broader AI concept without changing the historical dates.</p></div>
         <div className="evidence-table">
           <div className="evidence-row"><Evidence type="live" /><strong>Publicly observable</strong><p>Marketplace positioning, client signup, artisan signup and the marketer programme.</p></div>
           <div className="evidence-row"><Evidence type="documented" /><strong>Confirmed in supplied workflows</strong><p>Role selection, client onboarding, discovery, profile evaluation, booking intake, clarification, quotation, bounded negotiation, payment staging, service states and exception handling.</p></div>
-          <div className="evidence-row"><Evidence type="proposed" /><strong>Future recommendation</strong><p>A future AI assisted concept for enquiry handling, brief completeness, matching support, case summaries and human escalation.</p></div>
-          <div className="evidence-row"><Evidence type="pending" /><strong>Not claimed or publicly verified</strong><p>Admin screens, authenticated dashboards, production analytics, measured outcomes or implementation of the future AI recommendation.</p></div>
+          <div className="evidence-row"><Evidence type="reported" /><strong>Founder-reported internal work</strong><p>Two internal Gemini API workflows for matching and advisory screening were developed and tested during my leadership, according to my professional account. Enquiry triage, brief completeness and dispute summaries remain proposed.</p></div>
+          <div className="evidence-row"><Evidence type="pending" /><strong>Not claimed or publicly verified</strong><p>Private admin screens, source code, production use or customer adoption, measured performance and independent validation of these internal workflows are not demonstrated here.</p></div>
         </div>
       </section>
 
       <section className="takeaway">
         <p className="eyebrow">Leadership takeaway</p>
         <blockquote>“Designing the happy path was only the start. The real operating work was deciding what happens when information, price, materials, timing or trust changes during a job.”</blockquote>
-        <div className="takeaway-meta"><span>Project Manager &amp; Operations Lead</span><span>September 2024 to February 2026</span></div>
+        <div className="takeaway-meta"><span>Founder, Operations Lead &amp; Project Manager</span><span>September 2024 to February 2026</span></div>
       </section>
 
       <section className="source-note">
@@ -317,7 +318,7 @@ export default function Home() {
 
       <footer>
         <a className="brand" href="#top"><span className="brand-mark" aria-hidden="true"><i /></span><span>Fixstant <small>case study</small></span></a>
-        <p>Selected product &amp; marketplace operations work</p>
+        <p>Marketplace operations, applied AI and governance</p>
         <div><a href="https://fixstant.com/home" target="_blank" rel="noreferrer">Live marketplace ↗</a><a href="https://fixstant.com/marketers/" target="_blank" rel="noreferrer">Marketer portal ↗</a></div>
       </footer>
     </main>
